@@ -18,13 +18,6 @@ const spaceGroteskSans = Fredoka({
   display: "swap",
 });
 
-const unbounded = Fredoka({
-  subsets: ["latin"],
-  weight: ["600", "700"],
-  variable: "--font-display",
-  display: "swap",
-});
-
 export const metadata: Metadata = {
   // pins every relative/OG url to the .dev origin so nothing canonicalises back to .site
   metadataBase: new URL(config.site),
@@ -84,9 +77,9 @@ export default function RootLayout({
       lang="en"
       className={[
         spaceGroteskSans.variable,
-        unbounded.variable,
         "font-sans",
       ].join(" ")}
+      style={{ "--font-display": "var(--font-sans)" } as React.CSSProperties}
       suppressHydrationWarning
     >
       <head>
