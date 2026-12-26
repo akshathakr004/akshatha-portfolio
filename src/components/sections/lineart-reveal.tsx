@@ -46,8 +46,8 @@ export default function LineartRevealSection() {
         >
           {/* Finished Artwork (Right / Base) */}
           <img
-            src="/assets/rootly/image-8-2.png"
-            alt="Finished artwork"
+            src="/assets/portfolio/finished-character.jpg"
+            alt="Finished colored character illustration"
             draggable={false}
             className="absolute inset-0 w-full h-full object-cover"
           />
@@ -58,8 +58,8 @@ export default function LineartRevealSection() {
             style={{ clipPath: `inset(0 ${100 - split}% 0 0)` }}
           >
             <img
-              src="/assets/rootly/image-8-2.png"
-              alt="Lineart preview"
+              src="/assets/portfolio/lineart-character.jpg"
+              alt="Original character line art"
               draggable={false}
               className="absolute inset-0 w-full h-full object-cover grayscale contrast-[2.8] brightness-[1.15]"
             />

@@ -23,24 +23,24 @@ const config = {
   tagline: "Visual Communication Designer",
   email: "akshathak04@outlook.com",
   phone: "+91 9035293426",
-  site: "https://akshatha-krishnapur.netlify.app",
+  site: "https://akshatha-portfolio-nine.vercel.app",
   resumeUrl: "/assets/resume/Akshatha_Krishnapur_Resume.pdf",
 
-  // Attribution for the MIT base repository
-  githubUsername: "Naresh-Khatri",
-  githubRepo: "3d-portfolio",
+  githubUsername: "akshathakr004",
+  githubRepo: "akshatha-portfolio",
 
   get ogImg() {
     return this.site + "/assets/rootly/image-8-2.png";
   },
-  portfoliosHere: "https://www.behance.net/akshathkrishna2",
+  portfoliosHere: "https://www.behance.net/akshathkrishna6",
   social: {
-    twitter: "https://www.behance.net/akshathkrishna2",
-    linkedin: "https://www.behance.net/akshathkrishna2",
-    instagram: "https://www.behance.net/akshathkrishna2",
-    facebook: "https://www.behance.net/akshathkrishna2",
-    github: "https://github.com/Naresh-Khatri/3d-portfolio",
-    behance: "https://www.behance.net/akshathkrishna2",
+    twitter: "https://www.behance.net/akshathkrishna6",
+    linkedin: "https://www.linkedin.com/in/akshatha-krishnapur-175133452/",
+    instagram: "https://www.artstation.com/inkedxcandy1",
+    facebook: "https://www.artstation.com/inkedxcandy1",
+    github: "https://github.com/akshathakr004/akshatha-portfolio",
+    behance: "https://www.behance.net/akshathkrishna6",
+    artstation: "https://www.artstation.com/inkedxcandy1",
   },
 };
 

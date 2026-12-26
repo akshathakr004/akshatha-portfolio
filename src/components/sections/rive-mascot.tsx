@@ -22,8 +22,8 @@ export default function RiveMascotSection() {
   });
 
   const { RiveComponent, rive } = useRive({
-    src: "/assets/rive/rating_mascot.riv",
-    artboard: "Artboard 1",
+    src: "/assets/rive/5_star_rating.riv",
+    stateMachines: "Machine",
     autoplay: true,
   });
 
@@ -57,7 +57,7 @@ export default function RiveMascotSection() {
             Mascot Rating
           </h2>
           <p className="mt-3 text-slate-300 max-w-xl mx-auto">
-            Live embed of my actual <code className="text-pink-300">rating_mascot.riv</code> file
+            Tap a star to interact with my <code className="text-pink-300">5_star_rating.riv</code> animation
             (Artboard: <strong className="text-white">{meta.artboard}</strong>
             {meta.machines.length > 0 ? ` · State Machine: ${meta.machines.join(", ")}` : ""}).
           </p>

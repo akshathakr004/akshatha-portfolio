@@ -33,16 +33,17 @@ const WORKS: WorkItem[] = [
     ],
     accent: "#6fd3ff",
     summary:
-      "A grounded, friendly plant-care companion pairing a Bluetooth soil Pod with a Neubrutalist mobile app that turns moisture readings into plain-language care.",
+      "Rootly pairs a Bluetooth soil sensor Pod with a friendly plant-care app. The case study follows the product from the care problem and visual system through the key setup and plant-care flows.",
     details: [
-      "Audience: Home plant owners who are comfortable with apps and tired of guessing when to water.",
-      "Design System: Color, radius, sizing, stroke & drop-shadow tokens with reusable component variants and states.",
-      "Master Flows: Pod pairing setup, avatar selection, planting flow, and first live moisture reading.",
+      "Problem: Plant owners need clearer guidance than a calendar reminder when deciding whether a plant needs water.",
+      "Approach: Pair a Bluetooth soil Pod with a playful interface that presents moisture readings alongside approachable care guidance.",
+      "Design system: Reusable color, radius, sizing, stroke, shadow, component variant, and state definitions.",
+      "Core flows: Pod pairing, plant avatar selection, adding a plant, and viewing its first moisture reading.",
     ],
     links: [
       {
         label: "Open Figma Prototype",
-        href: "https://www.figma.com/proto/zKIdY25FxmTj5w4wCEH6lG/rootly-jury?node-id=1-246&starting-point-node-id=1%3A246",
+        href: "https://www.figma.com/design/zKIdY25FxmTj5w4wCEH6lG/rootly-jury?node-id=1-57&t=TITO0vKof70YAhIf-1",
       },
       {
         label: "Open Figma Slides",
@@ -51,11 +52,28 @@ const WORKS: WorkItem[] = [
     ],
   },
   {
+    id: "demon-blob-cursors",
+    title: "Demon Blob Cursor Pack",
+    category: "Illustration & Interaction Design",
+    year: "2025",
+    role: "Illustrator & Interaction Designer",
+    thumbnail: "/assets/portfolio/demon-blob-cursor-pack.png",
+    gallery: ["/assets/portfolio/demon-blob.gif"],
+    accent: "#f7a6e8",
+    summary:
+      "A character-led custom cursor pack featuring the Demon Blob illustration and an animated cursor preview.",
+    details: [
+      "Created the original Demon Blob character artwork for a custom cursor concept.",
+      "Presented the cursor design as an animated GIF and interactive desktop preview.",
+    ],
+  },
+  {
     id: "glow-of-reminiscence",
     title: "The Glow of Reminiscence",
     category: "Book Editing & Publication Design",
     year: "June 2025",
     role: "Freelance Book Editor & Publication Designer",
+    thumbnail: "/assets/portfolio/glow-of-reminiscence-cover.jpg",
     accent: "#ffe066",
     summary:
       "Full editorial, cover design, interior page layout, typesetting, and print production management — producing hundreds of copies for library distribution.",
@@ -67,7 +85,7 @@ const WORKS: WorkItem[] = [
     links: [
       {
         label: "View on Behance",
-        href: "https://www.behance.net/akshathkrishna2",
+        href: "https://www.behance.net/akshathkrishna6",
       },
     ],
   },
