@@ -8,7 +8,7 @@ import SkillsSection from "@/components/sections/skills";
 import ExperienceSection from "@/components/sections/experience";
 import ProjectsSection from "@/components/sections/projects";
 import LineartRevealSection from "@/components/sections/lineart-reveal";
-import RiveMascotSection from "@/components/sections/rive-mascot";
+import MascotSeriesSection from "@/components/sections/mascot-series";
 import ContactSection from "@/components/sections/contact";
 import HeroSection from "@/components/sections/hero";
 
@@ -26,7 +26,7 @@ function MainPage() {
         <ExperienceSection />
         <ProjectsSection />
         <LineartRevealSection />
-        <RiveMascotSection />
+        <MascotSeriesSection />
         <ContactSection />
       </main>
     </SmoothScroll>
