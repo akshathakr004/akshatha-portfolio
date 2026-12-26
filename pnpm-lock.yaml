@@ -41,6 +41,9 @@ importers:
       '@react-three/fiber':
         specifier: ^9.8.1
         version: 9.8.1(@types/react@19.2.14)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(three@0.185.1)
+      '@rive-app/react-canvas':
+        specifier: ^4.45.0
+        version: 4.45.0(react@19.2.4)
       '@splidejs/react-splide':
         specifier: ^0.7.12
         version: 0.7.12
@@ -1078,6 +1081,14 @@ packages:
       postprocessing: ^6.36.0
       react: ^19.0.0
       three: '>= 0.156.0'
+
+  '@rive-app/canvas@2.61.0':
+    resolution: {integrity: sha512-a1d3cMYO811NdU4JBT+G/IHlhbzkM5v43tyYc3gfz16sbXqhrO8+fV3dR6UHNceUR1m81klZLqjnnEI+vit6IQ==}
+
+  '@rive-app/react-canvas@4.45.0':
+    resolution: {integrity: sha512-VouFqWRUnNKHOd+ita7QGm8aMqF80mpKbYARccRRjRA1jDpE0l0jcqWD/AqaoQQ/J5r0+ehlvwGFGhje0gSfEg==}
+    peerDependencies:
+      react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0
 
   '@rtsao/scc@1.1.0':
     resolution: {integrity: sha512-zt6OdqaDoOnJ1ZYsCYGt9YmWzDXl4vQdKTyJev62gFhRGKdx7mcT54V9KIjg+d2wi9EXsPvAPKe7i7WjfVWB8g==}
@@ -4438,6 +4449,13 @@ snapshots:
       three: 0.185.1
     transitivePeerDependencies:
       - '@types/three'
+
+  '@rive-app/canvas@2.61.0': {}
+
+  '@rive-app/react-canvas@4.45.0(react@19.2.4)':
+    dependencies:
+      '@rive-app/canvas': 2.61.0
+      react: 19.2.4
 
   '@rtsao/scc@1.1.0': {}
 

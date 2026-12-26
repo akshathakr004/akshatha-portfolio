@@ -1,50 +1,47 @@
 const config = {
-  title: "Naresh Khatri | Full-Stack Developer",
+  title: "Akshatha Krishnapur | Visual Communication Designer",
   description: {
-    long: "Naresh Khatri, a full stack web developer. Projects include StoreKit, unottr, Coding Ducks, Gumbalup, PeakPosts and Kanbi.",
+    long: "Portfolio of Akshatha Krishnapur, a Visual Communication & UI/Visual Designer crafting data-driven interfaces, design systems, illustrations, print publications, merchandise, and interactive Rive experiences.",
     short:
-      "Discover the portfolio of Naresh, a full-stack developer creating interactive web experiences and innovative projects.",
+      "Visual Communication & UI/Visual Designer crafting playful, thoughtful digital and print experiences.",
   },
   keywords: [
-    "Naresh",
-    "portfolio",
-    "full-stack developer",
-    "creative technologist",
-    "web development",
-    "3D animations",
-    "interactive websites",
-    "StoreKit",
-    "unottr",
-    "Coding Ducks",
-    "Gumbalup",
-    "PeakPosts",
-    "Kanbi",
-    "web design",
-    "GSAP",
-    "React",
-    "Next.js",
-    "Framer Motion",
+    "Akshatha Krishnapur",
+    "Visual Communication Designer",
+    "UI/UX Designer",
+    "UI/Visual Designer",
+    "Portfolio",
+    "ROOTLY",
+    "Rive",
+    "Design Systems",
+    "Illustration",
+    "Poster Design",
+    "Merchandise Design",
+    "Figma",
   ],
-  author: "Naresh Khatri",
-  // hero line; reused as Person.description + llms.txt summary
-  tagline: "A Full Stack Web Developer",
-  email: "naresh.khatri2345@gmail.com",
-  site: "https://nareshkhatri.dev",
+  author: "Akshatha Krishnapur",
+  tagline: "Visual Communication Designer",
+  email: "akshathak04@outlook.com",
+  phone: "+91 9035293426",
+  site: "https://akshatha-krishnapur.netlify.app",
+  resumeUrl: "/assets/resume/Akshatha_Krishnapur_Resume.pdf",
 
-  // for github stars button
-  githubUsername: "naresh-khatri",
+  // Attribution for the MIT base repository
+  githubUsername: "Naresh-Khatri",
   githubRepo: "3d-portfolio",
 
   get ogImg() {
-    return this.site + "/assets/seo/og-image.png";
+    return this.site + "/assets/rootly/image-8-2.png";
   },
-  portfoliosHere: "https://portfolios.here/naresh-khatri",
+  portfoliosHere: "https://www.behance.net/akshathkrishna2",
   social: {
-    twitter: "https://x.com/nothotchaddi",
-    linkedin: "https://www.linkedin.com/in/naresh-khatri/",
-    instagram: "https://www.instagram.com/hotchaddi",
-    facebook: "https://www.facebook.com/HotChaddi/",
-    github: "https://github.com/Naresh-Khatri",
+    twitter: "https://www.behance.net/akshathkrishna2",
+    linkedin: "https://www.behance.net/akshathkrishna2",
+    instagram: "https://www.behance.net/akshathkrishna2",
+    facebook: "https://www.behance.net/akshathkrishna2",
+    github: "https://github.com/Naresh-Khatri/3d-portfolio",
+    behance: "https://www.behance.net/akshathkrishna2",
   },
 };
+
 export { config };
