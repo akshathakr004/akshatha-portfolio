@@ -2,7 +2,7 @@ import { cn } from "@/lib/utils";
 import Link from "next/link";
 import React from "react";
 import { Button } from "../ui/button";
-import { File, Github, Linkedin } from "lucide-react";
+import { File, Mail } from "lucide-react";
 import {
   Tooltip,
   TooltipContent,
@@ -11,7 +11,7 @@ import {
 import { usePreloader } from "../preloader";
 import { BlurIn, BoxReveal } from "../reveal-animations";
 import ScrollDownIcon from "../scroll-down-icon";
-import { SiGithub, SiLinkedin, SiX } from "react-icons/si";
+import { SiArtstation, SiBehance, SiGithub, SiLinkedin } from "react-icons/si";
 import { config } from "@/data/config";
 
 import SectionWrapper from "../ui/section-wrapper";
@@ -109,9 +109,9 @@ const HeroSection = () => {
                     <Link href={"#contact"}>
                       <Button
                         variant={"outline"}
-                        className="block w-full overflow-hidden"
+                        className="flex items-center gap-2 whitespace-nowrap"
                       >
-                        Hire Me
+                        <Mail size={18} /> Hire Me
                       </Button>
                     </Link>
                   </TooltipTrigger>
@@ -121,19 +121,12 @@ const HeroSection = () => {
                 </Tooltip>
                 <div className="flex items-center h-full gap-2">
                   <Link
-                    href={config.social.twitter}
-                    target="_blank"
-                  >
-                    <Button variant={"outline"}>
-                      <SiX size={24} />
-                    </Button>
-                  </Link>
-                  <Link
                     href={config.social.github}
                     target="_blank"
                     className="cursor-can-hover"
+                    aria-label="GitHub"
                   >
-                    <Button variant={"outline"}>
+                    <Button variant={"outline"} aria-label="GitHub">
                       <SiGithub size={24} />
                     </Button>
                   </Link>
@@ -142,9 +135,15 @@ const HeroSection = () => {
                     target="_blank"
                     className="cursor-can-hover"
                   >
-                    <Button variant={"outline"}>
+                    <Button variant={"outline"} aria-label="LinkedIn">
                       <SiLinkedin size={24} />
                     </Button>
+                  </Link>
+                  <Link href={config.social.behance} target="_blank" aria-label="Behance">
+                    <Button variant={"outline"} aria-label="Behance"><SiBehance size={24} /></Button>
+                  </Link>
+                  <Link href={config.social.artstation} target="_blank" aria-label="ArtStation">
+                    <Button variant={"outline"} aria-label="ArtStation"><SiArtstation size={24} /></Button>
                   </Link>
                 </div>
               </div>

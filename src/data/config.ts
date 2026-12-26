@@ -27,18 +27,15 @@ const config = {
   resumeUrl: "/assets/resume/Akshatha_Krishnapur_Resume.pdf",
 
   githubUsername: "akshathakr004",
-  githubRepo: "akshatha-portfolio",
+  githubRepo: "3d-portfolio",
 
   get ogImg() {
-    return this.site + "/assets/rootly/image-8-2.png";
+    return this.site + "/assets/portfolio/rootly-cover.png";
   },
   portfoliosHere: "https://www.behance.net/akshathkrishna6",
   social: {
-    twitter: "https://www.behance.net/akshathkrishna6",
     linkedin: "https://www.linkedin.com/in/akshatha-krishnapur-175133452/",
-    instagram: "https://www.artstation.com/inkedxcandy1",
-    facebook: "https://www.artstation.com/inkedxcandy1",
-    github: "https://github.com/akshathakr004/akshatha-portfolio",
+    github: "https://github.com/akshathakr004",
     behance: "https://www.behance.net/akshathkrishna6",
     artstation: "https://www.artstation.com/inkedxcandy1",
   },

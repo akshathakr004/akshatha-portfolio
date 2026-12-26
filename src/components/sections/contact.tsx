@@ -53,12 +53,12 @@ export default function ContactSection() {
           <p>
             3D keyboard &amp; base layout adapted from{" "}
             <a
-                href="https://github.com/akshathakr004/akshatha-portfolio"
+                href="https://github.com/Naresh-Khatri/3d-portfolio"
               target="_blank"
               rel="noreferrer"
               className="underline text-sky-300 hover:text-sky-200"
             >
-                akshathakr004/akshatha-portfolio
+                Naresh-Khatri/3d-portfolio
             </a>{" "}
             (MIT License).
           </p>

@@ -24,7 +24,7 @@ const WORKS: WorkItem[] = [
     category: "UI/UX Design",
     year: "2026",
     role: "UI/UX Designer & Design System Creator",
-    thumbnail: "/assets/rootly/image-8-2.png",
+    thumbnail: "/assets/portfolio/rootly-cover.png",
     gallery: [
       "/assets/rootly/image-8-2.png",
       "/assets/rootly/image-9-2.png",
@@ -42,12 +42,8 @@ const WORKS: WorkItem[] = [
     ],
     links: [
       {
-        label: "Open Figma Prototype",
-        href: "https://www.figma.com/design/zKIdY25FxmTj5w4wCEH6lG/rootly-jury?node-id=1-57&t=TITO0vKof70YAhIf-1",
-      },
-      {
-        label: "Open Figma Slides",
-        href: "https://www.figma.com/slides/zJ4dsYx8TsguB0c6qSR2A9/Rootly?node-id=3-426&t=x0rytR6qMsxa2iMu-0",
+        label: "View Rootly Prototype",
+        href: "https://www.figma.com/proto/zKIdY25FxmTj5w4wCEH6lG/rootly-jury?node-id=1-4269&starting-point-node-id=1%3A246",
       },
     ],
   },
@@ -184,6 +180,17 @@ export default function ProjectsSection() {
               </div>
             </div>
           ))}
+        </div>
+
+        <div className="mt-10 text-center">
+          <a
+            href="https://www.behance.net/akshathkrishna6"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-2 rounded-full border-4 border-[#171a3d] bg-[#ffc400] px-6 py-3 text-sm font-bold text-[#171a3d] shadow-[0_5px_0_#171a3d] hover:-translate-y-0.5 transition"
+          >
+            View other projects on Behance <ExternalLink className="w-4 h-4" />
+          </a>
         </div>
 
         {selected && (
