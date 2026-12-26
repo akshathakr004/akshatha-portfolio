@@ -12,6 +12,7 @@ type WorkItem = {
   role: string;
   thumbnail?: string;
   gallery?: string[];
+  prototypeUrl?: string;
   accent: string;
   summary: string;
   details: string[];
@@ -26,12 +27,7 @@ const WORKS: WorkItem[] = [
     year: "2026",
     role: "UI/UX Designer & Design System Creator",
     thumbnail: "/assets/portfolio/rootly-cover.png",
-    gallery: [
-      "/assets/rootly/image-8-2.png",
-      "/assets/rootly/image-9-2.png",
-      "/assets/rootly/image-10-2.png",
-      "/assets/rootly/image-11-2.png",
-    ],
+    prototypeUrl: "https://www.figma.com/proto/zKIdY25FxmTj5w4wCEH6lG/rootly-jury?node-id=1-246&starting-point-node-id=1%3A246&show-proto-sidebar=1",
     accent: "#6fd3ff",
     summary:
       "Rootly pairs a Bluetooth soil sensor Pod with a friendly plant-care app. The case study follows the product from the care problem and visual system through the key setup and plant-care flows.",
@@ -44,7 +40,7 @@ const WORKS: WorkItem[] = [
     links: [
       {
         label: "View Rootly Prototype",
-        href: "https://www.figma.com/proto/zKIdY25FxmTj5w4wCEH6lG/rootly-jury?node-id=1-4269&starting-point-node-id=1%3A246",
+        href: "https://www.figma.com/proto/zKIdY25FxmTj5w4wCEH6lG/rootly-jury?node-id=1-246&starting-point-node-id=1%3A246&show-proto-sidebar=1",
       },
     ],
   },
@@ -82,7 +78,7 @@ const WORKS: WorkItem[] = [
     links: [
       {
         label: "View on Behance",
-        href: "https://www.behance.net/akshathkrishna6",
+        href: "https://www.behance.net/gallery/260495753/The-Glow-of-Reminiscence-Book-Cover-Design",
       },
     ],
   },
@@ -123,6 +119,13 @@ export default function ProjectsSection() {
                 style={{ backgroundColor: item.accent }}
               >
                 {item.thumbnail ? (
+                  item.id === "rootly" ? (
+                    <img
+                      src={item.thumbnail}
+                      alt={item.title}
+                      className="h-full w-full object-contain p-7"
+                    />
+                  ) : (
                   <button
                     type="button"
                     onClick={() => setSelected(item)}
@@ -134,6 +137,7 @@ export default function ProjectsSection() {
                       className={`h-full w-full transition-transform duration-300 group-hover:scale-[1.02] ${item.id === "rootly" ? "object-contain p-7" : "object-cover"}`}
                     />
                   </button>
+                  )
                 ) : (
                   <div className="p-8 text-center flex flex-col items-center gap-3 text-[#171a3d]">
                     <div className="w-20 h-20 rounded-2xl border-4 border-[#171a3d] bg-white shadow-[0_6px_0_#171a3d] flex items-center justify-center">
@@ -163,6 +167,19 @@ export default function ProjectsSection() {
                       <li key={d}>{d}</li>
                     ))}
                   </ul>
+                  {item.prototypeUrl && (
+                    <div className="mt-5 overflow-hidden rounded-2xl border-2 border-[#171a3d] bg-[#f5f4ff] p-2 shadow-[0_4px_0_#171a3d]">
+                      <p className="px-2 pb-2 pt-1 text-sm font-bold">Try the interactive prototype</p>
+                      <div className="aspect-[16/10] overflow-hidden rounded-xl bg-white">
+                        <iframe
+                          title="Rootly interactive Figma prototype"
+                          src={`https://www.figma.com/embed?embed_host=share&url=${encodeURIComponent(item.prototypeUrl)}`}
+                          className="h-full w-full"
+                          allowFullScreen
+                        />
+                      </div>
+                    </div>
+                  )}
                 </div>
 
                 <div className="flex flex-wrap gap-3">
