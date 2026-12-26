@@ -1,6 +1,10 @@
 ﻿import { notFound } from "next/navigation";
 
-export const dynamic = "force-dynamic";
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return [];
+}
 
 export default function BlogPost(): never {
   notFound();
