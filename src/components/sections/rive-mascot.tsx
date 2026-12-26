@@ -1,16 +1,10 @@
 ﻿"use client";
 
 import React from "react";
-import { useRive } from "@rive-app/react-canvas";
+import Rive from "@rive-app/react-webgl2";
 import { Sparkles } from "lucide-react";
 
 export default function RiveMascotSection() {
-  const { RiveComponent } = useRive({
-    src: "/assets/rive/5_star_rating.riv",
-    stateMachines: "Machine",
-    autoplay: true,
-  });
-
   return (
     <section id="rive-mascot" className="relative scroll-mt-24 px-4 py-24">
       <div className="mx-auto max-w-5xl">
@@ -26,8 +20,14 @@ export default function RiveMascotSection() {
           </p>
         </div>
 
-        <div className="relative mx-auto h-[min(72vw,520px)] min-h-[300px] w-full max-w-3xl overflow-hidden rounded-3xl border border-white/15 bg-gradient-to-br from-slate-950 via-indigo-950 to-slate-900 shadow-2xl">
-          <RiveComponent className="h-full w-full cursor-pointer" />
+        <div className="mx-auto h-48 w-full max-w-3xl overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-xl sm:h-56">
+          <Rive
+            src="/assets/rive/5_star_rating.riv"
+            artboard="Artboard"
+            stateMachine="Machine"
+            className="h-full w-full touch-manipulation"
+            aria-label="Interactive five-star rating animation. Tap a star to interact."
+          />
           <span className="pointer-events-none absolute bottom-3 right-3 rounded-full border border-white/15 bg-black/60 px-3 py-1 font-mono text-[11px] text-lime-300">
             TAP A STAR · LIVE RIVE
           </span>

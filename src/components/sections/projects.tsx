@@ -1,7 +1,8 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { ExternalLink, BookOpen, Sparkles, X } from "lucide-react";
+import CursorsShowcaseSection from "./cursors-showcase";
 
 type WorkItem = {
   id: string;
@@ -90,6 +91,15 @@ const WORKS: WorkItem[] = [
 export default function ProjectsSection() {
   const [selected, setSelected] = useState<WorkItem | null>(null);
 
+  useEffect(() => {
+    if (!selected) return;
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setSelected(null);
+    };
+    window.addEventListener("keydown", closeOnEscape);
+    return () => window.removeEventListener("keydown", closeOnEscape);
+  }, [selected]);
+
   return (
     <section id="projects" className="relative py-20 px-4 scroll-mt-24">
       <div className="max-w-5xl mx-auto">
@@ -109,7 +119,7 @@ export default function ProjectsSection() {
               className="rounded-[28px] border-4 border-[#171a3d] bg-white shadow-[8px_8px_0_#171a3d] overflow-hidden grid md:grid-cols-12"
             >
               <div
-                className="md:col-span-5 relative min-h-[260px] flex items-center justify-center border-b-4 md:border-b-0 md:border-r-4 border-[#171a3d] overflow-hidden"
+                className={`relative flex items-center justify-center overflow-hidden border-b-4 border-[#171a3d] md:col-span-4 md:border-b-0 md:border-r-4 ${item.id === "rootly" ? "min-h-[180px] md:min-h-[220px]" : "min-h-[260px]"}`}
                 style={{ backgroundColor: item.accent }}
               >
                 {item.thumbnail ? (
@@ -121,7 +131,7 @@ export default function ProjectsSection() {
                     <img
                       src={item.thumbnail}
                       alt={item.title}
-                      className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                      className={`h-full w-full transition-transform duration-300 group-hover:scale-[1.02] ${item.id === "rootly" ? "object-contain p-7" : "object-cover"}`}
                     />
                   </button>
                 ) : (
@@ -137,7 +147,7 @@ export default function ProjectsSection() {
                 )}
               </div>
 
-              <div className="md:col-span-7 p-7 md:p-9 flex flex-col justify-between gap-5 text-[#171a3d]">
+              <div className="flex flex-col justify-between gap-5 p-7 text-[#171a3d] md:col-span-8 md:p-9">
                 <div>
                   <span
                     className="inline-block rounded-full border-[3px] border-[#171a3d] px-3 py-0.5 text-xs font-bold mb-3"
@@ -147,8 +157,8 @@ export default function ProjectsSection() {
                   </span>
                   <h3 className="text-2xl md:text-3xl font-bold mb-2">{item.title}</h3>
                   <p className="text-xs font-bold text-[#4d3fa6] mb-3">{item.role}</p>
-                  <p className="text-sm leading-relaxed mb-4 text-[#2e325c]">{item.summary}</p>
-                  <ul className="space-y-1.5 text-xs font-medium text-[#2e325c] list-disc ml-4">
+                  <p className="mb-4 text-base leading-relaxed text-[#2e325c]">{item.summary}</p>
+                  <ul className="ml-4 list-disc space-y-2 text-sm font-medium text-[#2e325c]">
                     {item.details.map((d) => (
                       <li key={d}>{d}</li>
                     ))}
@@ -173,7 +183,7 @@ export default function ProjectsSection() {
                       onClick={() => setSelected(item)}
                       className="inline-flex items-center gap-2 rounded-full border-4 border-[#171a3d] bg-white px-5 py-2.5 text-sm font-bold text-[#171a3d] shadow-[0_5px_0_#171a3d] hover:-translate-y-0.5 transition"
                     >
-                      View Screens
+                      {item.id === "demon-blob-cursors" ? "Preview Cursors" : "View Screens"}
                     </button>
                   )}
                 </div>
@@ -196,10 +206,14 @@ export default function ProjectsSection() {
         {selected && (
           <div
             className="fixed inset-0 z-50 bg-[#171a3d]/80 backdrop-blur-sm flex items-center justify-center p-4"
+            role="presentation"
             onClick={() => setSelected(null)}
           >
             <div
               className="relative w-full max-w-4xl max-h-[88vh] overflow-y-auto rounded-[28px] border-4 border-[#171a3d] bg-white shadow-[10px_10px_0_#171a3d] p-6 md:p-8"
+              role="dialog"
+              aria-modal="true"
+              aria-label={`${selected.title} preview`}
               onClick={(e) => e.stopPropagation()}
             >
               <button
@@ -210,17 +224,18 @@ export default function ProjectsSection() {
               >
                 <X className="w-5 h-5" strokeWidth={3} />
               </button>
-              <h3 className="text-2xl font-bold text-[#171a3d] mb-4 pr-12">{selected.title}</h3>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                {selected.gallery?.map((src, i) => (
-                  <img
-                    key={i}
-                    src={src}
-                    alt={`${selected.title} screen ${i + 1}`}
-                    className="w-full h-56 object-cover rounded-2xl border-4 border-[#171a3d] shadow-[0_4px_0_#171a3d]"
-                  />
-                ))}
-              </div>
+              {selected.id === "demon-blob-cursors" ? (
+                <CursorsShowcaseSection />
+              ) : (
+                <>
+                  <h3 className="mb-4 pr-12 text-2xl font-bold text-[#171a3d]">{selected.title}</h3>
+                  <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                    {selected.gallery?.map((src, i) => (
+                      <img key={i} src={src} alt={`${selected.title} screen ${i + 1}`} className="h-56 w-full rounded-2xl border-4 border-[#171a3d] object-cover shadow-[0_4px_0_#171a3d]" />
+                    ))}
+                  </div>
+                </>
+              )}
             </div>
           </div>
         )}

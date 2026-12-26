@@ -109,7 +109,7 @@ const HeroSection = () => {
                     <Link href={"#contact"}>
                       <Button
                         variant={"outline"}
-                        className="flex items-center gap-2 whitespace-nowrap"
+                        className="flex items-center gap-2 whitespace-nowrap border-slate-700 bg-white text-slate-950 hover:bg-slate-100 hover:text-slate-950"
                       >
                         <Mail size={18} /> Hire Me
                       </Button>
@@ -126,8 +126,8 @@ const HeroSection = () => {
                     className="cursor-can-hover"
                     aria-label="GitHub"
                   >
-                    <Button variant={"outline"} aria-label="GitHub">
-                      <SiGithub size={24} />
+                    <Button variant={"outline"} aria-label="GitHub" className="border-slate-700 bg-white text-slate-950 hover:bg-slate-100 hover:text-slate-950">
+                      <SiGithub size={24} color="#0f172a" />
                     </Button>
                   </Link>
                   <Link
@@ -135,15 +135,15 @@ const HeroSection = () => {
                     target="_blank"
                     className="cursor-can-hover"
                   >
-                    <Button variant={"outline"} aria-label="LinkedIn">
-                      <SiLinkedin size={24} />
+                    <Button variant={"outline"} aria-label="LinkedIn" className="border-slate-700 bg-white text-slate-950 hover:bg-slate-100 hover:text-slate-950">
+                      <SiLinkedin size={24} color="#0f172a" />
                     </Button>
                   </Link>
                   <Link href={config.social.behance} target="_blank" aria-label="Behance">
-                    <Button variant={"outline"} aria-label="Behance"><SiBehance size={24} /></Button>
+                    <Button variant={"outline"} aria-label="Behance" className="border-slate-700 bg-white text-slate-950 hover:bg-slate-100 hover:text-slate-950"><SiBehance size={24} color="#0f172a" /></Button>
                   </Link>
                   <Link href={config.social.artstation} target="_blank" aria-label="ArtStation">
-                    <Button variant={"outline"} aria-label="ArtStation"><SiArtstation size={24} /></Button>
+                    <Button variant={"outline"} aria-label="ArtStation" className="border-slate-700 bg-white text-slate-950 hover:bg-slate-100 hover:text-slate-950"><SiArtstation size={24} color="#0f172a" /></Button>
                   </Link>
                 </div>
               </div>
