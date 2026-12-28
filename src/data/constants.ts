@@ -325,15 +325,14 @@ export const EXPERIENCE: Experience[] = [
   },
   {
     id: 3,
-    periods: [{ start: "2023", end: "2025" }],
-    title: "Print Production and Coordination Assistant",
-    company: "Ayoon Digital Gate · Part-time",
+    periods: [{ start: "2024", end: "2025" }],
+    title: "Student Works",
+    company: "Rotaract Club of MAHE",
     description: [
-      "Assisted with print production workflows, file checks, and vendor coordination.",
-      "Prepared custom apparel & merchandise designs for accurate print output.",
-      "Managed timelines from final artwork approval through delivery.",
+      "As Student Graphic Design Head, designed pins, badges, T-shirts, hoodies, certificates, and posters for Rotaract Club of MAHE.",
+      "Helped with apparel design, printing, and delivery for Manipal Optica Student Chapter.",
     ],
-    skills: [SkillNames.NGINX, SkillNames.DOCKER, SkillNames.VIM, SkillNames.TS],
+    skills: [SkillNames.JS, SkillNames.TS, SkillNames.EXPO, SkillNames.NEXTJS],
   },
 ];
 

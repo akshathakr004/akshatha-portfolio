@@ -16,7 +16,7 @@ const ExperienceSection = () => {
         <SectionHeader
           id="experience"
           title="Experience"
-          desc="My professional journey."
+          desc="Professional and student work."
           className="mb-12 md:mb-20 mt-0"
         />
 
